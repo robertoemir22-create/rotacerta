@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="service_description">O RotaCerta lê somente a tela de ofertas da Uber, 99 e inDrive para calcular se a corrida compensa e mostrar o cartão colorido. Nada é enviado para a internet.</string>
+</resources>
